@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Antigravity-themed portfolio of a creative developer and designer." />
+  <title>Dhinesh — Antigravity Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-orbit">
+      <div class="loader-core"></div>
+      <div class="loader-dot"></div>
+    </div>
+    <p class="loader-text">Initializing zero gravity...</p>
+  </div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Galaxy backdrop layers -->
+  <div class="galaxy" aria-hidden="true">
+    <div class="stars stars-1"></div>
+    <div class="stars stars-2"></div>
+    <div class="stars stars-3"></div>
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+    <div class="planet planet-1"></div>
+    <div class="planet planet-2"></div>
+    <div class="planet planet-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo" aria-label="Home">
+      <i class="fa-solid fa-rocket logo-icon" aria-hidden="true"></i>
+      <span class="logo-mark"></span>
+      <span class="logo-text">MDWEBDEVELEPMENT</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <canvas id="particles" class="particles"></canvas>
+
+      <div class="floating-orb orb-1" aria-hidden="true"></div>
+      <div class="floating-orb orb-2" aria-hidden="true"></div>
+      <div class="floating-orb orb-3" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-tag">"Design the future. Animate the impossible. Build beyond gravity."</p>
+        <h1 class="hero-title">
+          <span class="hero-line">Hi, I'm</span>
+          <span class="hero-line gradient-text moving-name" data-text="Dhinesh">Dhinesh</span>
+        </h1>
+        <p class="hero-subtitle">Creative Developer <span class="dot-sep">•</span> Designer</p>
+        <p class="hero-desc">
+          Building immersive digital experiences that float beyond the ordinary —
+          where motion, light, and code drift together in zero gravity.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Get in Touch</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <div class="mouse">
+          <div class="mouse-wheel"></div>
+        </div>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-sub">A glimpse into the creator behind the pixels.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-bio glass reveal">
+          <p>
+            Hi, I'm <strong>Dhinesh</strong>. This is my first portfolio project, built
+            to explore creative web design with floating motion and futuristic visuals.
+          </p>
+          <p>
+            I'm learning and improving every day in <em>frontend development</em>,
+            <em>UI design</em>, and <em>interactive animation</em> to craft better user
+            experiences.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <div class="fact-card glass float-card" data-float-delay="0">
+            <i class="fa-solid fa-rocket fact-icon"></i>
+            <h3>5+ Years</h3>
+            <p>Crafting digital experiences across the web.</p>
+          </div>
+          <div class="fact-card glass float-card" data-float-delay="0.5">
+            <i class="fa-solid fa-globe fact-icon"></i>
+            <h3>Remote</h3>
+            <p>Working with teams across the galaxy.</p>
+          </div>
+          <div class="fact-card glass float-card" data-float-delay="1">
+            <i class="fa-solid fa-bolt fact-icon"></i>
+            <h3>Motion</h3>
+            <p>Obsessed with animation, physics, and feel.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-strip">
+        <div class="skill-icon" title="HTML5"><i class="fa-brands fa-html5"></i></div>
+        <div class="skill-icon" title="CSS3"><i class="fa-brands fa-css3-alt"></i></div>
+        <div class="skill-icon" title="JavaScript"><i class="fa-brands fa-js"></i></div>
+        <div class="skill-icon" title="React"><i class="fa-brands fa-react"></i></div>
+        <div class="skill-icon" title="Node.js"><i class="fa-brands fa-node-js"></i></div>
+        <div class="skill-icon" title="Python"><i class="fa-brands fa-python"></i></div>
+        <div class="skill-icon" title="Git"><i class="fa-brands fa-git-alt"></i></div>
+        <div class="skill-icon" title="Figma"><i class="fa-brands fa-figma"></i></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-sub">A selection of work — drifting through space and time.</p>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- Skills Section (Orbit) -->
+    <section id="skills" class="section skills">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Skill <span class="gradient-text">Galaxy</span></h2>
+        <p class="section-sub">Technologies revolving around my craft.</p>
+      </div>
+
+      <div class="orbit-wrap">
+        <div class="orbit-system">
+          <div class="orbit-core">
+            <span>Skills</span>
+          </div>
+
+          <!-- Frontend ring -->
+          <div class="orbit orbit-1" data-label="Frontend">
+            <div class="orbit-ring"></div>
+            <div class="orbit-item" style="--angle:0deg"><i class="fa-brands fa-react"></i><span>React</span></div>
+            <div class="orbit-item" style="--angle:90deg"><i class="fa-brands fa-vuejs"></i><span>Vue</span></div>
+            <div class="orbit-item" style="--angle:180deg"><i class="fa-brands fa-css3-alt"></i><span>Tailwind</span></div>
+            <div class="orbit-item" style="--angle:270deg"><i class="fa-brands fa-js"></i><span>TypeScript</span></div>
+          </div>
+
+          <!-- Backend ring -->
+          <div class="orbit orbit-2" data-label="Backend">
+            <div class="orbit-ring"></div>
+            <div class="orbit-item" style="--angle:45deg"><i class="fa-brands fa-node-js"></i><span>Node</span></div>
+            <div class="orbit-item" style="--angle:135deg"><i class="fa-brands fa-python"></i><span>Python</span></div>
+            <div class="orbit-item" style="--angle:225deg"><i class="fa-solid fa-database"></i><span>Postgres</span></div>
+            <div class="orbit-item" style="--angle:315deg"><i class="fa-solid fa-leaf"></i><span>Mongo</span></div>
+          </div>
+
+          <!-- Tools ring -->
+          <div class="orbit orbit-3" data-label="Tools">
+            <div class="orbit-ring"></div>
+            <div class="orbit-item" style="--angle:0deg"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+            <div class="orbit-item" style="--angle:90deg"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+            <div class="orbit-item" style="--angle:180deg"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
+            <div class="orbit-item" style="--angle:270deg"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+          </div>
+        </div>
+
+        <div class="orbit-legend">
+          <div class="legend-item"><span class="legend-dot dot-1"></span> Frontend</div>
+          <div class="legend-item"><span class="legend-dot dot-2"></span> Backend</div>
+          <div class="legend-item"><span class="legend-dot dot-3"></span> Tools</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-sub">Open to collaborations, freelance, and stardust ideas.</p>
+      </div>
+
+      <div class="contact-wrap">
+        <form class="contact-form glass" id="contactForm" novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" required autocomplete="name" />
+            <label for="name">Your Name</label>
+            <span class="field-line"></span>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" required autocomplete="email" />
+            <label for="email">Your Email</label>
+            <span class="field-line"></span>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <label for="message">Your Message</label>
+            <span class="field-line"></span>
+          </div>
+          <div class="field">
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" />
+            <label for="phone">Customer Phone Number</label>
+            <span class="field-line"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span>Send Transmission</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+
+        <div class="contact-side">
+          <p class="contact-email">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:mdkingofall555@gmail.com">mdkingofall555@gmail.com</a>
+          </p>
+          <p class="contact-email">
+            <i class="fa-brands fa-whatsapp"></i>
+            <a href="https://wa.me/919566721432" target="_blank" rel="noopener noreferrer">WhatsApp: +91 95667 21432</a>
+          </p>
+          <div class="socials">
+            <a href="#" class="social" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://wa.me/919566721432" class="social" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i class="fa-solid fa-rocket logo-icon" aria-hidden="true"></i>
+        <span class="logo-mark"></span>
+        <span class="logo-text">MDWEBDEVELEPMENT</span>
+      </div>
+      <p>&copy; <span id="year"></span> Dhinesh. Drifting through the cosmos.</p>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span>Transmission sent. I'll reply soon.</span>
+  </div>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
